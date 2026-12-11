@@ -205,6 +205,7 @@ ti.Forefestal_hymns = titles_gr_GR_cog.ti.Forefestal_hymns
 ti.Forerunner = titles_gr_GR_cog.ti.Forerunner
 ti.ForMartyrs_1hymn = titles_gr_GR_cog.ti.ForMartyrs_1hymn
 ti.ForMartyrs_hymns = titles_gr_GR_cog.ti.ForMartyrs_hymns
+ti.ForMaster_1hymn = titles_gr_GR_cog.ti.ForMaster_1hymn
 ti.FromMenaion = titles_gr_GR_cog.ti.FromMenaion
 ti.FromSmallVespers = titles_gr_GR_cog.ti.FromSmallVespers
 ti.FromVespers = titles_gr_GR_cog.ti.FromVespers
