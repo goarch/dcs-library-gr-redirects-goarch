@@ -69,13 +69,13 @@ euUNC.Ode3T.melody = eu.unction_gr_GR_cog.euUNC.Ode3T.melody
 euUNC.Ode3T.incipit = eu.unction_gr_US_goa.euUNC.Ode3T.incipit
 euUNC.Ode3T.text = eu.unction_gr_US_goa.euUNC.Ode3T.text
 
-euUNC.Kathisma11.mode = eu.unction_gr_US_goa.euUNC.Kathisma11.mode
+euUNC.Kathisma11.mode = eu.unction_gr_GR_cog.euUNC.Kathisma11.mode
 euUNC.Kathisma11.greekmelody = eu.unction_gr_GR_cog.euUNC.Kathisma11.greekmelody
 euUNC.Kathisma11.melody = eu.unction_gr_GR_cog.euUNC.Kathisma11.melody
 euUNC.Kathisma11.incipit = eu.unction_gr_US_goa.euUNC.Kathisma11.incipit
 euUNC.Kathisma11.text = eu.unction_gr_US_goa.euUNC.Kathisma11.text
 
-euUNC.Kathisma12.mode = eu.unction_gr_US_goa.euUNC.Kathisma12.mode
+euUNC.Kathisma12.mode = eu.unction_gr_GR_cog.euUNC.Kathisma12.mode
 euUNC.Kathisma12.greekmelody = eu.unction_gr_GR_cog.euUNC.Kathisma12.greekmelody
 euUNC.Kathisma12.melody = eu.unction_gr_GR_cog.euUNC.Kathisma12.melody
 euUNC.Kathisma12.incipit = eu.unction_gr_US_goa.euUNC.Kathisma12.incipit
@@ -156,7 +156,7 @@ euUNC.Ode6T.melody = eu.unction_gr_GR_cog.euUNC.Ode6T.melody
 euUNC.Ode6T.incipit = eu.unction_gr_US_goa.euUNC.Ode6T.incipit
 euUNC.Ode6T.text = eu.unction_gr_US_goa.euUNC.Ode6T.text
 
-euUNC.Kontakion.mode = eu.unction_gr_US_goa.euUNC.Kontakion.mode
+euUNC.Kontakion.mode = eu.unction_gr_GR_cog.euUNC.Kontakion.mode
 euUNC.Kontakion.greekmelody = eu.unction_gr_GR_cog.euUNC.Kontakion.greekmelody
 euUNC.Kontakion.melody = eu.unction_gr_GR_cog.euUNC.Kontakion.melody
 euUNC.Kontakion.incipit = eu.unction_gr_US_goa.euUNC.Kontakion.incipit
@@ -239,34 +239,34 @@ euUNC.Ode9T.text = eu.unction_gr_US_goa.euUNC.Ode9T.text
 
 euUNC.Ode9End.text = eu.unction_gr_GR_cog.euUNC.Ode9End.text
 
-euUNC.Exaposteilarion.mode = eu.unction_gr_US_goa.euUNC.Exaposteilarion.mode
+euUNC.Exaposteilarion.mode = eu.unction_gr_GR_cog.euUNC.Exaposteilarion.mode
 euUNC.Exaposteilarion.greekmelody = eu.unction_gr_GR_cog.euUNC.Exaposteilarion.greekmelody
 euUNC.Exaposteilarion.melody = eu.unction_gr_GR_cog.euUNC.Exaposteilarion.melody
 euUNC.Exaposteilarion.incipit = eu.unction_gr_US_goa.euUNC.Exaposteilarion.incipit
 euUNC.Exaposteilarion.text = eu.unction_gr_US_goa.euUNC.Exaposteilarion.text
 
-euUNC.Lauds1.mode = eu.unction_gr_US_goa.euUNC.Lauds1.mode
+euUNC.Lauds1.mode = eu.unction_gr_GR_cog.euUNC.Lauds1.mode
 euUNC.Lauds1.greekmelody = eu.unction_gr_GR_cog.euUNC.Lauds1.greekmelody
 euUNC.Lauds1.melody = eu.unction_gr_GR_cog.euUNC.Lauds1.melody
 euUNC.Lauds1.incipit = eu.unction_gr_US_goa.euUNC.Lauds1.incipit
 euUNC.Lauds1.text = eu.unction_gr_US_goa.euUNC.Lauds1.text
 
-euUNC.Lauds2.mode = eu.unction_gr_US_goa.euUNC.Lauds2.mode
+euUNC.Lauds2.mode = eu.unction_gr_GR_cog.euUNC.Lauds2.mode
 euUNC.Lauds2.melody = eu.unction_gr_GR_cog.euUNC.Lauds2.melody
 euUNC.Lauds2.incipit = eu.unction_gr_US_goa.euUNC.Lauds2.incipit
 euUNC.Lauds2.text = eu.unction_gr_US_goa.euUNC.Lauds2.text
 
-euUNC.Lauds3.mode = eu.unction_gr_US_goa.euUNC.Lauds3.mode
+euUNC.Lauds3.mode = eu.unction_gr_GR_cog.euUNC.Lauds3.mode
 euUNC.Lauds3.melody = eu.unction_gr_GR_cog.euUNC.Lauds3.melody
 euUNC.Lauds3.incipit = eu.unction_gr_US_goa.euUNC.Lauds3.incipit
 euUNC.Lauds3.text = eu.unction_gr_US_goa.euUNC.Lauds3.text
 
-euUNC.LaudsTheotokion.mode = eu.unction_gr_US_goa.euUNC.LaudsTheotokion.mode
+euUNC.LaudsTheotokion.mode = eu.unction_gr_GR_cog.euUNC.LaudsTheotokion.mode
 euUNC.LaudsTheotokion.melody = eu.unction_gr_GR_cog.euUNC.LaudsTheotokion.melody
 euUNC.LaudsTheotokion.incipit = eu.unction_gr_US_goa.euUNC.LaudsTheotokion.incipit
 euUNC.LaudsTheotokion.text = eu.unction_gr_US_goa.euUNC.LaudsTheotokion.text
 
-euUNC.Troparion.mode = eu.unction_gr_US_goa.euUNC.Troparion.mode
+euUNC.Troparion.mode = eu.unction_gr_GR_cog.euUNC.Troparion.mode
 euUNC.Troparion.greekmelody = eu.unction_gr_GR_cog.euUNC.Troparion.greekmelody
 euUNC.Troparion.melody = eu.unction_gr_GR_cog.euUNC.Troparion.melody
 euUNC.Troparion.incipit = eu.unction_gr_US_goa.euUNC.Troparion.incipit
